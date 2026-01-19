@@ -1,0 +1,5 @@
+196	pwd	PID: 79937
+197	ls -a	PID: 79939
+198	ls	PID: 79940
+199	ls -l	PID: 79941
+200	ls -l	PID: 79942

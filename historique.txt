@@ -1,0 +1,5 @@
+3	man ls 	PID: 79024
+4	ls 	PID: 79172
+5	pwd 	PID: 79209
+6	pwd 	PID: 79235
+7	isntance 1 	PID: 79393

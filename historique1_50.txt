@@ -1,0 +1,5 @@
+46	ls	PID: 79582
+47	pwd	PID: 79583
+48	pwd	PID: 79584
+49	ls -a	PID: 79585
+50	ls -l	PID: 79586

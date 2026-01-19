@@ -1,0 +1,5 @@
+96	ls	PID: 79822
+97	ls -l	PID: 79823
+98	ls -l	PID: 79825
+99	pwd	PID: 79826
+100	ls -a	PID: 79827
