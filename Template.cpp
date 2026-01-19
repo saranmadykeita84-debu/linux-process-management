@@ -223,9 +223,7 @@ void AfficherNomParticipant()
     cout <<"||  Date de creation:         01/12/2024   ||" << endl;
     cout <<"||  Date de Modification:    04/12/2024    ||" << endl;
     cout <<"||  Travail realise par:                   ||" << endl;
-    cout <<"||  DIALLO THIERNO RASSID -> DIAT10010001  ||" << endl;
-    cout <<"||  BAH MAMADOU SANOUSSY  -> BAHM02080500  ||" << endl;
-    cout <<"||  KEITA SARAN MADY      -> KEIS02060000  ||" << endl;
+    cout <<"||  KEITA SARAN MADY                       ||" << endl;
     cout <<"=============================================" << endl;
     cout << endl;
 
